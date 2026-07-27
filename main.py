@@ -1,8 +1,8 @@
 import django
 import datetime as dt
 
-from user import User
-from character import Character
+from models import User
+from models import Character
 
 def main ():
     pass
