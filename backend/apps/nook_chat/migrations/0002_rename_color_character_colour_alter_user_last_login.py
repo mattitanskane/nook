@@ -6,7 +6,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ('nook_client', '0001_initial'),
+        ('nook_chat', '0001_initial'),
     ]
 
     operations = [

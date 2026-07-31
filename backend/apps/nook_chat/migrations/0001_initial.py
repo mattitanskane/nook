@@ -28,7 +28,7 @@ class Migration(migrations.Migration):
                 ('symbol', models.CharField(max_length=1, verbose_name='ASCII representation of character')),
                 ('color', models.CharField(max_length=32, verbose_name='color of ASCII symbol')),
                 ('favourite_thing', models.CharField(max_length=64)),
-                ('user', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, to='nook_client.user')),
+                ('user', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, to='nook_chat.user')),
             ],
         ),
     ]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nook</title>
+</head>
+<body>
+    <div id="app">
+        {% if user.is_authenticated %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Sender</th>
+                    <th>Timestamp</th>
+                    <th>Content</th>
+                    <!-- <th>Session</th> -->
+                </tr>
+            </thead>
+            <tbody>
+                {% for message in chatmessages %}
+                <tr>
+                    <td>{{ message.sender.username }}</td>
+                    <td>{{ message.timestamp }}</td>
+                    <td>{{ message.content }}</td>
+                    <!-- <td>{{ message.session }}</td> -->
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4">No chat messages found.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <p>Please log in to view chat messages.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

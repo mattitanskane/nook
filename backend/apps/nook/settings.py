@@ -27,11 +27,14 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+SERVER_HOST = "0.0.0.0"
+SERVER_PORT = 5151
+
 
 # Application definition
 
 INSTALLED_APPS = [
-    'nook_client.apps.NookClientConfig',
+    'nook_chat',
     "rest_framework",
     'django_extensions',
     'django.contrib.admin',
